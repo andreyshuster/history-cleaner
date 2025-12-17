@@ -1,0 +1,5 @@
+ls -la
+cd /home
+git status
+pwd
+cat file.txt
